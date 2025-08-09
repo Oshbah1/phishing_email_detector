@@ -1,0 +1,13 @@
+From: PayPal Support <paypal.alerts@gmail.com>
+Subject: URGENT: Verify your account now to avoid suspension!!!
+
+Dear Customer,
+
+We detected UNUSUAL ACTIVITY on your account. To avoid SUSPENSION, verify your account immediately.
+Click the secure link: http://paypa1.com.secure-login.co/verify
+(If the link doesn't work, copy and paste into your browser.)
+
+We attached your INVOICE for the last payment (invoice.zip).
+
+Thanks,
+PayPal Security Team

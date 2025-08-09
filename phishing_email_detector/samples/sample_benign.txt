@@ -1,0 +1,9 @@
+From: HR Department <hr@company-example.com>
+Subject: Meeting agenda for next week
+
+Hi team,
+
+Please find the agenda for next week's meeting below. Let us know if you have questions.
+
+Best regards,
+HR
